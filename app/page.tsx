@@ -1,7 +1,7 @@
 import Image from "next/image";
 
 export default function Home() {
-  const calendly = process.env.NEXT_PUBLIC_CALENDLY_URL || "#"; // ej. https://calendly.com/tu-usuario/estrategia
+  const calendly = process.env.NEXT_PUBLIC_CALENDLY_URL || "#"; 
 
   return (
     <>
@@ -11,105 +11,225 @@ export default function Home() {
         <div className="absolute -top-24 -right-24 h-72 w-72 rounded-full blur-3xl bg-orange-500/30" />
         <div className="max-w-7xl mx-auto px-6 pt-20 pb-24 text-center relative z-10">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-white/15 text-xs text-white/70 mb-6">
-            <span className="h-2 w-2 rounded-full bg-orange-500 animate-pulse" /> Marketing · Software · Automatización
+            <span className="h-2 w-2 rounded-full bg-orange-500 animate-pulse" /> GrowthFlow
           </div>
           <h1 className="text-4xl md:text-6xl font-extrabold leading-tight">
             <span className="bg-clip-text text-transparent bg-gradient-to-r from-white via-orange-200 to-orange-500">
-              Escala tu negocio con tecnología y marketing estratégico
+              Tu negocio no necesita más herramientas. Necesita que todo funcione junto.
             </span>
           </h1>
-          <p className="mt-5 text-lg md:text-xl text-white/70 max-w-3xl mx-auto">
-            Soluciones integrales de marketing digital, desarrollo de software a la medida, automatización de procesos y consultoría experta.
+          <p className="mt-6 text-lg md:text-xl text-white/70 max-w-3xl mx-auto leading-relaxed">
+            Diseñamos sistemas de crecimiento que conectan adquisición de clientes, ventas, automatización y operación.
+            <br/><br/>
+            <strong className="text-white">Más oportunidades. Menos trabajo manual. Una operación preparada para escalar.</strong>
           </p>
-          <div className="mt-8 flex flex-col sm:flex-row items-center justify-center gap-4">
+          <div className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
             <a href="#cta" className="px-8 py-4 rounded-2xl bg-orange-500 text-black font-bold shadow-xl shadow-orange-500/40 hover:bg-orange-600 transition">
-              Reserva tu estrategia gratis
+              Solicitar diagnóstico
             </a>
-            <a href="#casos" className="px-8 py-4 rounded-2xl border border-white/20 text-white/90 hover:bg-white/5 transition">
-              Ver casos de éxito
+            <a href="#metodo" className="px-8 py-4 rounded-2xl border border-white/20 text-white/90 hover:bg-white/5 transition">
+              Conocer GrowthFlow
             </a>
           </div>
-          <div className="mt-10 grid grid-cols-2 md:grid-cols-4 gap-6 text-left max-w-4xl mx-auto">
-            {[
-              ['+312%', 'ROI medio'],
-              ['100%', 'A medida'],
-              ['24/7', 'Automatización'],
-              ['360°', 'Consultoría']
-            ].map(([stat, label]) => (
-              <div key={label} className="rounded-2xl border border-white/10 p-4 bg-white/5">
-                <div className="text-3xl font-extrabold text-white">{stat}</div>
-                <div className="text-sm text-white/60">{label}</div>
+        </div>
+      </section>
+
+      {/* Problema */}
+      <section className="py-20 px-6 border-t border-white/10 bg-[#0f0f0f]">
+        <div className="max-w-4xl mx-auto text-center">
+          <h2 className="text-3xl font-bold mb-8">De procesos dispersos a un sistema de crecimiento</h2>
+          <p className="text-xl text-white/70 leading-relaxed mb-6">
+            Muchas empresas crecen acumulando herramientas, hojas de cálculo, WhatsApp, campañas y procesos manuales.
+          </p>
+          <p className="text-xl text-white/70 leading-relaxed mb-6">
+            El problema no siempre es conseguir otra herramienta.
+            <br/>
+            El problema es que <strong className="text-orange-400">nada está conectado.</strong>
+          </p>
+          <p className="text-xl text-white/70 leading-relaxed">
+            GrowthFlow analiza cómo llegan tus clientes, cómo los atiendes, cómo vendes y cómo opera tu negocio para construir un sistema más simple, medible y escalable.
+          </p>
+        </div>
+      </section>
+
+      {/* Líneas de Negocio (Soluciones) */}
+      <section id="servicios" className="py-24 px-6 relative z-10">
+        <div className="max-w-7xl mx-auto">
+          <h2 className="text-4xl font-bold mb-16 text-center">Tres formas en las que podemos ayudarte</h2>
+          <div className="grid md:grid-cols-3 gap-8">
+            {/* 1. Adquisición y Funnels */}
+            <div className="group p-8 rounded-3xl border border-orange-500/30 bg-gradient-to-br from-white/5 to-transparent hover:border-orange-500/60 hover:shadow-[0_0_30px_rgba(255,102,0,0.35)] transition flex flex-col">
+              <div className="text-2xl font-bold mb-4">Adquisición y Funnels</div>
+              <p className="text-white/80 mb-6 flex-grow">
+                Creamos sistemas para transformar tráfico en oportunidades comerciales.
+              </p>
+              <ul className="space-y-3 mb-8 text-white/70">
+                <li>• Campañas de adquisición</li>
+                <li>• Funnels high-ticket</li>
+                <li>• Landing pages</li>
+                <li>• Estrategia de conversión</li>
+                <li>• Remarketing</li>
+                <li>• Seguimiento comercial</li>
+                <li>• Medición y optimización</li>
+              </ul>
+              <div className="text-orange-300 font-semibold mb-6">
+                Objetivo: generar conversaciones comerciales, no simplemente clics.
               </div>
-            ))}
+              <a href="#cta" className="inline-block text-center px-6 py-3 rounded-xl bg-white/10 hover:bg-white/20 text-white font-medium transition">
+                Quiero generar más oportunidades
+              </a>
+            </div>
+
+            {/* 2. Automatización Comercial */}
+            <div className="group p-8 rounded-3xl border border-orange-500/30 bg-gradient-to-br from-white/5 to-transparent hover:border-orange-500/60 hover:shadow-[0_0_30px_rgba(255,102,0,0.35)] transition flex flex-col">
+              <div className="text-2xl font-bold mb-4">Automatización Comercial</div>
+              <p className="text-white/80 mb-6 flex-grow">
+                Automatizamos las tareas repetitivas que frenan a tu equipo y hacen que prospectos se pierdan.
+              </p>
+              <ul className="space-y-3 mb-8 text-white/70">
+                <li>• CRM y pipelines comerciales</li>
+                <li>• Automatizaciones de seguimiento</li>
+                <li>• WhatsApp y email</li>
+                <li>• Integraciones entre herramientas</li>
+                <li>• Inteligencia artificial aplicada</li>
+                <li>• Recordatorios y procesos automáticos</li>
+                <li>• Dashboards comerciales</li>
+              </ul>
+              <div className="text-orange-300 font-semibold mb-6">
+                Objetivo: que cada oportunidad tenga un siguiente paso.
+              </div>
+              <a href="#cta" className="inline-block text-center px-6 py-3 rounded-xl bg-white/10 hover:bg-white/20 text-white font-medium transition">
+                Quiero automatizar mi operación
+              </a>
+            </div>
+
+            {/* 3. Integración y Transformación Digital */}
+            <div className="group p-8 rounded-3xl border border-orange-500/30 bg-gradient-to-br from-white/5 to-transparent hover:border-orange-500/60 hover:shadow-[0_0_30px_rgba(255,102,0,0.35)] transition flex flex-col">
+              <div className="text-2xl font-bold mb-4">Integración y Transformación Digital</div>
+              <p className="text-white/80 mb-6 flex-grow">
+                Cuando las herramientas existentes ya no son suficientes, diseñamos soluciones adaptadas a la forma en que realmente trabaja tu empresa.
+              </p>
+              <ul className="space-y-3 mb-8 text-white/70">
+                <li>• Sistemas internos</li>
+                <li>• Portales para clientes</li>
+                <li>• Digitalización de procesos</li>
+                <li>• Integración de ventas y operación</li>
+                <li>• Control de información</li>
+                <li>• Dashboards</li>
+                <li>• Desarrollo de aplicaciones</li>
+                <li>• Arquitecturas personalizadas</li>
+              </ul>
+              <div className="text-orange-300 font-semibold mb-6">
+                No obligamos a tu empresa a adaptarse al software. Construimos tecnología alrededor de tu operación.
+              </div>
+              <a href="#cta" className="inline-block text-center px-6 py-3 rounded-xl bg-white/10 hover:bg-white/20 text-white font-medium transition">
+                Quiero analizar mi empresa
+              </a>
+            </div>
           </div>
         </div>
       </section>
 
-      {/* Social Proof */}
-      <section className="py-6 border-t border-b border-white/10 bg-[#0f0f0f]">
-        <div className="max-w-7xl mx-auto px-6 grid grid-cols-2 md:grid-cols-5 gap-6 opacity-80">
-          {['Meta & Google Ads', 'Next.js & React', 'Desarrollo Mobile', 'Make & Zapier', 'Consultoría Estratégica'].map(x => (
-            <div key={x} className="text-center text-xs tracking-widest text-white/60 font-medium">{x}</div>
-          ))}
-        </div>
-      </section>
+      {/* Experiencia y Proyectos */}
+      <section id="proyectos" className="py-24 px-6 border-t border-white/10 bg-[#0f0f0f] relative overflow-hidden">
+        <div className="absolute top-0 right-0 w-[600px] h-[600px] bg-orange-500/5 rounded-full blur-[100px] pointer-events-none" />
+        <div className="max-w-7xl mx-auto relative z-10">
+          <div className="text-center mb-16 max-w-3xl mx-auto">
+            <h2 className="text-4xl font-bold mb-6">Experiencia aplicada en proyectos reales</h2>
+            <p className="text-xl text-white/70">
+              Hemos trabajado con organizaciones, empresas y proyectos propios para transformar procesos, comunicación y crecimiento mediante tecnología.
+            </p>
+          </div>
 
-      {/* Servicios */}
-      <section id="servicios" className="py-16 px-6 relative z-10">
-        <div className="max-w-7xl mx-auto">
-          <h2 className="text-3xl font-bold mb-8 text-center md:text-left">Nuestros <span className="text-orange-400">Servicios</span></h2>
-          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
-            {[
-              ['Agencia de Marketing', 'Funnels · Tráfico Pagado · SEO', 'Atrae clientes calificados con campañas científicas y embudos de alta conversión.'],
-              ['Desarrollo de Software', 'Apps · Web · Sistemas', 'Creamos aplicaciones móviles y plataformas web a la medida de tus necesidades.'],
-              ['Automatización', 'Zapier · Make · IA', 'Optimiza procesos, ahorra horas de trabajo y cierra ventas 24/7 de forma automática.'],
-              ['Consultoría', 'Estrategia · Negocios', 'Asesoramiento experto para escalar tu modelo de negocio y dominar el mercado.']
-            ].map(([title, stack, desc]) => (
-              <div key={title} className="group p-6 rounded-2xl border border-orange-500/30 bg-gradient-to-br from-white/5 to-transparent hover:border-orange-500/60 hover:shadow-[0_0_30px_rgba(255,102,0,0.35)] transition flex flex-col">
-                <div className="text-xl font-bold mb-1">{title}</div>
-                <div className="text-xs tracking-wider text-orange-200/80 mb-3">{stack}</div>
-                <p className="text-white/80 flex-grow">{desc}</p>
-                <a href="#cta" className="mt-5 inline-block text-orange-400 hover:text-orange-300 font-semibold transition">Quiero este servicio →</a>
+          {/* Logo Wall Monocromático */}
+          <div className="flex flex-wrap justify-center gap-12 md:gap-20 mb-16">
+            <div className="text-2xl font-black tracking-widest text-white/40 hover:text-white transition duration-500 cursor-default">CEM / CEDIC</div>
+            <div className="text-2xl font-black tracking-widest text-white/40 hover:text-white transition duration-500 cursor-default">CINDEC</div>
+            <div className="text-2xl font-black tracking-widest text-white/40 hover:text-orange-500 transition duration-500 cursor-default">IMPERSEAL MÉXICO</div>
+          </div>
+
+          {/* Tarjetas de Casos */}
+          <div className="grid md:grid-cols-3 gap-8">
+            {/* CEDIC */}
+            <div className="p-8 rounded-3xl bg-white/5 border border-white/10 hover:border-white/30 transition flex flex-col">
+              <div className="text-sm font-bold tracking-wider text-emerald-400 bg-emerald-400/10 px-4 py-1.5 rounded-full w-fit mb-6 uppercase">
+                Institucional
               </div>
-            ))}
+              <h3 className="text-2xl font-bold mb-2">CEM / CEDIC</h3>
+              <div className="text-orange-400 font-medium mb-6">Transformación digital y desarrollo de producto</div>
+              <p className="text-white/70 mb-8 flex-grow">
+                Diseño y desarrollo de soluciones digitales para apoyar iniciativas de comunicación, formación y vinculación a nivel nacional.
+              </p>
+              <div>
+                <strong className="block text-white mb-2">Soluciones implementadas:</strong>
+                <p className="text-white/60 text-sm">Aplicaciones digitales · Automatización · Arquitectura tecnológica · Experiencias de usuario</p>
+              </div>
+            </div>
+
+            {/* CINDEC */}
+            <div className="p-8 rounded-3xl bg-white/5 border border-white/10 hover:border-white/30 transition flex flex-col">
+              <div className="text-sm font-bold tracking-wider text-blue-400 bg-blue-400/10 px-4 py-1.5 rounded-full w-fit mb-6 uppercase">
+                Organización
+              </div>
+              <h3 className="text-2xl font-bold mb-2">CINDEC</h3>
+              <div className="text-orange-400 font-medium mb-6">Estrategia y ecosistema digital</div>
+              <p className="text-white/70 mb-8 flex-grow">
+                Implementación de herramientas y soluciones digitales orientadas a fortalecer la presencia, comunicación y operación de la organización.
+              </p>
+              <div>
+                <strong className="block text-white mb-2">Áreas de trabajo:</strong>
+                <p className="text-white/60 text-sm">Estrategia digital · Desarrollo web · Automatización · Comunicación</p>
+              </div>
+            </div>
+
+            {/* Imperseal */}
+            <div className="p-8 rounded-3xl bg-white/5 border border-orange-500/20 hover:border-orange-500/50 transition flex flex-col relative overflow-hidden">
+              <div className="absolute top-0 right-0 w-32 h-32 bg-orange-500/10 rounded-full blur-2xl" />
+              <div className="text-sm font-bold tracking-wider text-orange-400 bg-orange-400/10 px-4 py-1.5 rounded-full w-fit mb-6 uppercase">
+                Proyecto Propio
+              </div>
+              <h3 className="text-2xl font-bold mb-2">Imperseal México</h3>
+              <div className="text-orange-400 font-medium mb-6">Un negocio construido sobre la infraestructura GrowthFlow</div>
+              <p className="text-white/70 mb-8 flex-grow">
+                Imperseal funciona también como laboratorio operativo de GrowthFlow: aplicamos nuestros propios sistemas de adquisición, seguimiento comercial, cotización, operación y control para desarrollar una empresa desde dentro.
+              </p>
+              <div>
+                <strong className="block text-white mb-2">Soluciones implementadas:</strong>
+                <p className="text-white/60 text-sm">Generación de clientes · CRM · Automatización comercial · Cotizador · Gestión operativa</p>
+              </div>
+            </div>
+          </div>
+
+          <div className="mt-20 text-center">
+            <h3 className="text-3xl font-extrabold mb-4">No proponemos tecnología desde la teoría.</h3>
+            <p className="text-xl text-white/70 mb-8">La construimos, implementamos y utilizamos en operaciones reales.</p>
+            <a href="#cta" className="inline-block px-8 py-4 rounded-2xl bg-white/10 text-white font-bold hover:bg-white/20 transition">
+              Conoce cómo podemos ayudarte
+            </a>
           </div>
         </div>
       </section>
 
-      {/* Beneficios */}
-      <section id="beneficios" className="py-16 px-6 bg-gradient-to-b from-[#0f0f0f] to-black">
+      {/* Metodología (Cómo trabajamos) */}
+      <section id="metodo" className="py-24 px-6 bg-gradient-to-b from-[#000] to-[#0a0a0a]">
         <div className="max-w-7xl mx-auto">
-          <h2 className="text-3xl font-bold mb-8 text-center md:text-left">¿Por qué elegir <span className="text-orange-400">GrowthFlow</span>?</h2>
-          <div className="grid md:grid-cols-3 gap-6">
-            {[
-              ['Soluciones 360°', 'Marketing + Tecnología + Automatización bajo el mismo techo para sincronizar tus resultados.'],
-              ['Basado en Datos', 'Decisiones respaldadas por analíticas reales, dashboards interactivos y pruebas A/B contínuas.'],
-              ['Desarrollo a Medida', 'No usamos plantillas genéricas. Creamos arquitecturas de software y marketing que tu negocio exige.']
-            ].map(([pain, sol]) => (
-              <div key={pain} className="p-6 rounded-2xl bg-white/5 border border-white/10 shadow-lg hover:bg-white/10 transition">
-                <div className="text-sm uppercase tracking-wider text-orange-400/80 font-bold">{pain}</div>
-                <div className="mt-3 text-lg text-white/90 leading-relaxed">{sol}</div>
-              </div>
-            ))}
+          <div className="text-center mb-16">
+            <h2 className="text-4xl font-bold mb-4">No empezamos vendiéndote software</h2>
+            <p className="text-xl text-white/70">Empezamos entendiendo cómo funciona tu negocio.</p>
           </div>
-        </div>
-      </section>
-
-      {/* Método */}
-      <section id="metodo" className="py-16 px-6">
-        <div className="max-w-7xl mx-auto">
-          <h2 className="text-3xl font-bold mb-10 text-center md:text-left">Nuestro Método</h2>
-          <div className="grid md:grid-cols-3 gap-6">
+          
+          <div className="grid md:grid-cols-4 gap-6">
             {[
-              ['Diagnóstico y Estrategia', 'Auditamos tu negocio, mercado y procesos para trazar un plan de acción a medida.'],
-              ['Desarrollo e Implementación', 'Lanzamos tus campañas, construimos tu software y configuramos tus automatizaciones.'],
-              ['Escalamiento y Optimización', 'Medimos resultados, iteramos rápidamente y escalamos para maximizar tu ROI.']
+              ['Diagnóstico', 'Identificamos dónde se pierden clientes, tiempo, información y dinero.'],
+              ['Arquitectura', 'Diseñamos el sistema de crecimiento y las integraciones necesarias.'],
+              ['Implementación', 'Construimos, automatizamos e integramos las herramientas.'],
+              ['Optimización', 'Medimos lo que ocurre y mejoramos continuamente el sistema.']
             ].map(([title, desc], i) => (
-              <div key={title} className="relative p-8 pt-10 rounded-2xl bg-white/5 border border-white/10 hover:border-white/20 transition">
-                <div className="absolute -top-4 -left-4 h-10 w-10 flex items-center justify-center rounded-full bg-orange-500 text-black font-extrabold text-lg shadow-lg">
+              <div key={title} className="relative p-8 pt-12 rounded-2xl bg-white/5 border border-white/10 hover:border-orange-500/40 transition">
+                <div className="absolute -top-5 left-6 h-12 w-12 flex items-center justify-center rounded-full bg-orange-500 text-black font-extrabold text-xl shadow-lg">
                   {i + 1}
                 </div>
-                <div className="text-xl font-bold mb-3">{title}</div>
+                <div className="text-2xl font-bold mb-4">{title}</div>
                 <p className="text-white/70 leading-relaxed">{desc}</p>
               </div>
             ))}
@@ -117,117 +237,69 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Casos de éxito */}
-      <section id="casos" className="py-20 px-6 bg-[#0f0f0f] relative overflow-hidden">
+      {/* Visión */}
+      <section className="py-24 px-6 relative overflow-hidden">
         <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-orange-500/5 rounded-full blur-[100px] pointer-events-none" />
-        <div className="max-w-7xl mx-auto relative z-10">
-          <h2 className="text-3xl font-bold mb-10 text-center md:text-left">Casos de Éxito Destacados</h2>
-          <div className="grid lg:grid-cols-2 gap-8">
-            {/* CEDIC SOUC */}
-            <div className="p-8 md:p-10 rounded-3xl bg-white/5 border border-white/10 flex flex-col justify-between group hover:border-orange-500/50 transition duration-500 shadow-xl">
-              <div>
-                <div className="flex justify-between items-start mb-6">
-                  <div className="text-xs font-bold tracking-wider text-emerald-400 bg-emerald-400/10 px-4 py-1.5 rounded-full uppercase">App Móvil & Web</div>
-                  <a href="https://landingpage-souc.vercel.app/" target="_blank" rel="noreferrer" className="text-white/40 group-hover:text-white transition flex items-center gap-1 text-sm font-medium">Visitar Proyecto <span>↗</span></a>
-                </div>
-                <h3 className="text-3xl font-extrabold mb-3">CEDIC SOUC 2026 | México</h3>
-                <p className="text-white/70 mb-6 text-lg leading-relaxed">
-                  Desarrollo integral de la aplicación oficial para la Conferencia del Episcopado Mexicano. Diseñada para acompañar a los fieles en el Octavario por la unidad de los cristianos, con una experiencia inmersiva y herramientas litúrgicas.
-                </p>
-                <ul className="space-y-3 mb-8">
-                  <li className="flex items-center gap-3 text-white/90">
-                    <span className="flex-shrink-0 flex items-center justify-center w-5 h-5 rounded-full bg-orange-500/20 text-orange-400">✓</span> 
-                    Reflexiones Diarias y Modo Audio integrado
-                  </li>
-                  <li className="flex items-center gap-3 text-white/90">
-                    <span className="flex-shrink-0 flex items-center justify-center w-5 h-5 rounded-full bg-orange-500/20 text-orange-400">✓</span> 
-                    Interfaz inmersiva diseñada para la oración
-                  </li>
-                  <li className="flex items-center gap-3 text-white/90">
-                    <span className="flex-shrink-0 flex items-center justify-center w-5 h-5 rounded-full bg-orange-500/20 text-orange-400">✓</span> 
-                    Despliegue exitoso en App Store y Google Play
-                  </li>
-                </ul>
-              </div>
-              <a href="https://landingpage-souc.vercel.app/" target="_blank" rel="noreferrer" className="inline-flex w-fit items-center gap-2 text-base font-bold text-black bg-white px-6 py-3 rounded-xl hover:bg-orange-500 transition duration-300">
-                Ver Landing Page del Proyecto
+        <div className="max-w-5xl mx-auto relative z-10 text-center">
+          <h2 className="text-4xl font-bold mb-12">Marketing + Tecnología + Operación</h2>
+          <p className="text-xl text-white/80 mb-16 max-w-3xl mx-auto">
+            GrowthFlow trabaja en la intersección entre tres áreas que normalmente están separadas.
+          </p>
+          
+          <div className="grid md:grid-cols-3 gap-8">
+            <div className="p-8 rounded-2xl bg-white/5 border border-white/10">
+              <h3 className="text-2xl font-bold text-orange-400 mb-4">Crecimiento</h3>
+              <p className="text-white/80 text-lg">Conseguir oportunidades comerciales.</p>
+            </div>
+            <div className="p-8 rounded-2xl bg-white/5 border border-white/10">
+              <h3 className="text-2xl font-bold text-orange-400 mb-4">Tecnología</h3>
+              <p className="text-white/80 text-lg">Automatizar e integrar información.</p>
+            </div>
+            <div className="p-8 rounded-2xl bg-white/5 border border-white/10">
+              <h3 className="text-2xl font-bold text-orange-400 mb-4">Operación</h3>
+              <p className="text-white/80 text-lg">Convertir esas oportunidades en procesos repetibles.</p>
+            </div>
+          </div>
+          
+          <p className="mt-16 text-2xl font-semibold text-white/90">
+            El resultado es una infraestructura digital diseñada para acompañar el crecimiento de tu empresa.
+          </p>
+        </div>
+      </section>
+
+      {/* Final CTA */}
+      <section id="cta" className="py-24 px-6 relative z-10 bg-[#0f0f0f] border-t border-white/10">
+        <div className="max-w-5xl mx-auto rounded-[2.5rem] p-10 md:p-16 bg-gradient-to-r from-orange-600 to-amber-500 text-black shadow-[0_20px_80px_rgba(255,102,0,0.3)]">
+          <div className="text-center max-w-3xl mx-auto">
+            <h2 className="text-4xl md:text-5xl font-extrabold mb-8">¿Dónde está frenándose tu crecimiento?</h2>
+            
+            <div className="text-xl font-medium mb-10 space-y-2 text-black/80">
+              <p>Puede ser adquisición.</p>
+              <p>Puede ser seguimiento.</p>
+              <p>Puede ser operación.</p>
+              <p>Puede ser que tus herramientas simplemente no estén hablando entre ellas.</p>
+            </div>
+            
+            <p className="text-2xl font-bold mb-10">Lo primero es identificarlo.</p>
+            
+            <div className="bg-white/95 p-10 rounded-3xl shadow-xl text-left">
+              <h3 className="text-2xl font-bold mb-4 text-black">Solicita un diagnóstico de GrowthFlow</h3>
+              <p className="text-black/70 mb-8 text-lg">
+                Analizamos tu proceso comercial y operativo para detectar oportunidades de crecimiento, automatización e integración.
+              </p>
+              <a href={calendly} target="_blank" rel="noreferrer" className="block text-center w-full px-8 py-5 rounded-xl bg-black text-white font-bold text-xl hover:bg-neutral-900 transition shadow-lg">
+                Solicitar diagnóstico
               </a>
             </div>
-
-            {/* Placeholder for future case */}
-            <div className="p-8 md:p-10 rounded-3xl bg-white/5 border border-white/10 flex flex-col justify-center items-center text-center border-dashed group hover:bg-white/10 transition duration-300">
-               <div className="w-20 h-20 rounded-full bg-white/5 flex items-center justify-center mb-6 group-hover:scale-110 transition duration-500">
-                  <span className="text-4xl text-white/40 group-hover:text-orange-400 transition">+</span>
-               </div>
-               <h3 className="text-2xl font-bold text-white/80 mb-2">Tu proyecto puede ser el próximo</h3>
-               <p className="text-white/50 mt-2 max-w-sm text-lg">Agenda una llamada y descubramos cómo podemos llevar tus resultados comerciales o tecnológicos al siguiente nivel.</p>
-               <span className="mt-8 px-8 py-3 rounded-xl border border-white/20 text-white/90 group-hover:border-orange-500 group-hover:text-orange-400 transition font-medium">Empezar ahora</span>
-            </div>
           </div>
         </div>
       </section>
 
-      {/* CTA / Lead Block */}
-      <section id="cta" className="py-24 px-6 relative z-10">
-        <div className="max-w-5xl mx-auto rounded-[2.5rem] p-8 md:p-14 bg-gradient-to-r from-orange-600 to-amber-500 text-black shadow-[0_20px_80px_rgba(255,102,0,0.3)]">
-          <div className="grid md:grid-cols-2 gap-12 items-center">
-            <div>
-              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-black/10 text-black font-semibold text-sm mb-6">
-                Consultoría Gratuita
-              </div>
-              <h3 className="text-4xl md:text-5xl font-extrabold leading-tight">¿Listo para escalar tu negocio?</h3>
-              <p className="mt-4 text-black/80 text-lg font-medium">Agenda una llamada y te mostraremos un plan de acción para marketing o desarrollo de software en solo 20 minutos.</p>
-              <a href={calendly} target="_blank" rel="noreferrer" className="mt-8 inline-flex items-center px-8 py-4 rounded-2xl bg-black text-white font-bold text-lg hover:bg-neutral-900 hover:scale-105 transition-all shadow-xl">
-                Reservar en Calendly ↗
-              </a>
-            </div>
-            <div className="bg-white/90 p-8 rounded-3xl shadow-xl">
-              <h4 className="text-xl font-bold mb-6 text-black">O déjanos tus datos</h4>
-              <form className="space-y-4" action={process.env.NEXT_PUBLIC_LEAD_HOOK_URL} method="POST">
-                <div>
-                  <label className="sr-only" htmlFor="name">Nombre</label>
-                  <input id="name" name="name" placeholder="Tu Nombre" className="w-full px-5 py-4 rounded-xl bg-white border border-black/10 text-black placeholder:text-black/40 focus:outline-none focus:ring-2 focus:ring-orange-500 transition shadow-sm" required/>
-                </div>
-                <div>
-                  <label className="sr-only" htmlFor="email">Email</label>
-                  <input id="email" name="email" type="email" placeholder="Correo Electrónico" className="w-full px-5 py-4 rounded-xl bg-white border border-black/10 text-black placeholder:text-black/40 focus:outline-none focus:ring-2 focus:ring-orange-500 transition shadow-sm" required/>
-                </div>
-                <div>
-                  <label className="sr-only" htmlFor="whatsapp">WhatsApp</label>
-                  <input id="whatsapp" name="whatsapp" placeholder="Número de WhatsApp" className="w-full px-5 py-4 rounded-xl bg-white border border-black/10 text-black placeholder:text-black/40 focus:outline-none focus:ring-2 focus:ring-orange-500 transition shadow-sm" required/>
-                </div>
-                <button type="submit" className="w-full px-5 py-4 rounded-xl bg-orange-500 text-black font-bold text-lg hover:bg-orange-600 transition shadow-md mt-2">Quiero mi estrategia</button>
-              </form>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* FAQ */}
-      <section id="faq" className="py-20 px-6 border-t border-white/10">
-        <div className="max-w-4xl mx-auto">
-          <div className="text-center mb-12">
-            <h2 className="text-3xl md:text-4xl font-bold mb-4">Preguntas Frecuentes</h2>
-            <p className="text-white/60 text-lg">Todo lo que necesitas saber sobre cómo trabajamos.</p>
-          </div>
-          <div className="space-y-4">
-            {[
-              ['¿Desarrollan software o hacen marketing?', 'Hacemos ambos. GrowthFlow nació de la necesidad de integrar marketing efectivo con tecnología robusta, ofreciendo soluciones 360° para escalar negocios digitales sin fricciones entre agencias y desarrolladores.'],
-              ['¿Cuánto cuesta un proyecto con ustedes?', 'Depende del alcance, ya sea una campaña de Ads, automatización o una App móvil. Trabajamos con paquetes personalizados y modelos de revenue share (compartir beneficios). Cotizamos a la medida tras el diagnóstico inicial.'],
-              ['¿Cuándo empezaré a ver resultados?', 'En servicios de marketing, típicamente la fase de estabilización toma 30 días y la rentabilidad 60-90 días. En desarrollo de software, establecemos milestones (entregables) claros desde las primeras semanas para que veas progreso constante.'],
-              ['¿Qué necesito para empezar a trabajar con GrowthFlow?', 'Tener claridad en tu oferta de valor, disposición para invertir en el crecimiento de tu marca, y decisión firme para escalar a nivel técnico o comercial. Nosotros nos encargamos de la ejecución tecnológica y estratégica.']
-            ].map(([q, a]) => (
-              <details key={q} className="group p-6 rounded-2xl bg-white/5 border border-white/10 cursor-pointer hover:bg-white/10 transition">
-                <summary className="font-bold text-white outline-none list-none flex justify-between items-center text-lg">
-                  {q}
-                  <span className="text-orange-500 group-open:rotate-45 transition-transform duration-300 text-2xl leading-none flex-shrink-0 ml-4">+</span>
-                </summary>
-                <p className="mt-4 text-white/70 leading-relaxed text-base">{a}</p>
-              </details>
-            ))}
-          </div>
-        </div>
-      </section>
+      {/* Footer Minimalista */}
+      <footer className="py-12 px-6 border-t border-white/10 text-center">
+        <div className="text-2xl font-extrabold tracking-tight mb-4">GrowthFlow</div>
+        <div className="text-white/60 tracking-widest text-sm uppercase">Crecimiento · Automatización · Integración Digital</div>
+      </footer>
     </>
   );
 }
