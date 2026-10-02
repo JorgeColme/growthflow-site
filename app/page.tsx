@@ -1,6 +1,5 @@
 "use client";
 import { InlineWidget } from "react-calendly";
-import Image from "next/image";
 
 export default function Home() {
   const calendly = process.env.NEXT_PUBLIC_CALENDLY_URL || "#"; 
