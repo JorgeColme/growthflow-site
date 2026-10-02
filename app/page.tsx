@@ -1,3 +1,5 @@
+"use client";
+import { InlineWidget } from "react-calendly";
 import Image from "next/image";
 
 export default function Home() {
@@ -143,9 +145,9 @@ export default function Home() {
 
           {/* Logo Wall Monocromático */}
           <div className="flex flex-wrap justify-center gap-12 md:gap-20 mb-16">
-            <div className="text-2xl font-black tracking-widest text-white/40 hover:text-white transition duration-500 cursor-default">CEM / CEDIC</div>
-            <div className="text-2xl font-black tracking-widest text-white/40 hover:text-white transition duration-500 cursor-default">CINDEC</div>
-            <div className="text-2xl font-black tracking-widest text-white/40 hover:text-orange-500 transition duration-500 cursor-default">IMPERSEAL MÉXICO</div>
+            <a href="https://cem.org.mx/" target="_blank" rel="noreferrer" className="text-2xl font-black tracking-widest text-white/40 hover:text-white transition duration-500">CEM / CEDIC</a>
+            <a href="https://cindec.com/" target="_blank" rel="noreferrer" className="text-2xl font-black tracking-widest text-white/40 hover:text-white transition duration-500">CINDEC</a>
+            <a href="https://www.imperseal.mx/" target="_blank" rel="noreferrer" className="text-2xl font-black tracking-widest text-white/40 hover:text-orange-500 transition duration-500">IMPERSEAL MÉXICO</a>
           </div>
 
           {/* Tarjetas de Casos */}
@@ -155,7 +157,10 @@ export default function Home() {
               <div className="text-sm font-bold tracking-wider text-emerald-400 bg-emerald-400/10 px-4 py-1.5 rounded-full w-fit mb-6 uppercase">
                 Institucional
               </div>
-              <h3 className="text-2xl font-bold mb-2">CEM / CEDIC</h3>
+              <h3 className="text-2xl font-bold mb-2 flex items-center gap-1.5">
+                <a href="https://cem.org.mx/" target="_blank" rel="noreferrer" className="hover:text-emerald-400 transition">CEM</a> / 
+                <a href="https://cedic.cem.org.mx/" target="_blank" rel="noreferrer" className="hover:text-emerald-400 transition">CEDIC ↗</a>
+              </h3>
               <div className="text-orange-400 font-medium mb-6">Transformación digital y desarrollo de producto</div>
               <p className="text-white/70 mb-8 flex-grow">
                 Diseño y desarrollo de soluciones digitales para apoyar iniciativas de comunicación, formación y vinculación a nivel nacional.
@@ -171,7 +176,9 @@ export default function Home() {
               <div className="text-sm font-bold tracking-wider text-blue-400 bg-blue-400/10 px-4 py-1.5 rounded-full w-fit mb-6 uppercase">
                 Organización
               </div>
-              <h3 className="text-2xl font-bold mb-2">CINDEC</h3>
+              <h3 className="text-2xl font-bold mb-2">
+                <a href="https://cindec.com/" target="_blank" rel="noreferrer" className="hover:text-blue-400 transition inline-flex items-center gap-1">CINDEC ↗</a>
+              </h3>
               <div className="text-orange-400 font-medium mb-6">Estrategia y ecosistema digital</div>
               <p className="text-white/70 mb-8 flex-grow">
                 Implementación de herramientas y soluciones digitales orientadas a fortalecer la presencia, comunicación y operación de la organización.
@@ -188,7 +195,9 @@ export default function Home() {
               <div className="text-sm font-bold tracking-wider text-orange-400 bg-orange-400/10 px-4 py-1.5 rounded-full w-fit mb-6 uppercase">
                 Proyecto Propio
               </div>
-              <h3 className="text-2xl font-bold mb-2">Imperseal México</h3>
+              <h3 className="text-2xl font-bold mb-2">
+                <a href="https://www.imperseal.mx/" target="_blank" rel="noreferrer" className="hover:text-orange-400 transition inline-flex items-center gap-1">Imperseal México ↗</a>
+              </h3>
               <div className="text-orange-400 font-medium mb-6">Un negocio construido sobre la infraestructura GrowthFlow</div>
               <p className="text-white/70 mb-8 flex-grow">
                 Imperseal funciona también como laboratorio operativo de GrowthFlow: aplicamos nuestros propios sistemas de adquisición, seguimiento comercial, cotización, operación y control para desarrollar una empresa desde dentro.
@@ -282,14 +291,21 @@ export default function Home() {
             
             <p className="text-2xl font-bold mb-10">Lo primero es identificarlo.</p>
             
-            <div className="bg-white/95 p-10 rounded-3xl shadow-xl text-left">
-              <h3 className="text-2xl font-bold mb-4 text-black">Solicita un diagnóstico de GrowthFlow</h3>
-              <p className="text-black/70 mb-8 text-lg">
-                Analizamos tu proceso comercial y operativo para detectar oportunidades de crecimiento, automatización e integración.
+            <div className="bg-white p-4 md:p-8 rounded-3xl shadow-xl text-left overflow-hidden">
+              <h3 className="text-2xl font-bold mb-4 text-black px-4">Solicita un diagnóstico de GrowthFlow</h3>
+              <p className="text-black/70 mb-6 text-lg px-4">
+                Analizamos tu proceso comercial y operativo para detectar oportunidades de crecimiento, automatización e integración. Selecciona un horario a continuación:
               </p>
-              <a href={calendly} target="_blank" rel="noreferrer" className="block text-center w-full px-8 py-5 rounded-xl bg-black text-white font-bold text-xl hover:bg-neutral-900 transition shadow-lg">
-                Solicitar diagnóstico
-              </a>
+              
+              {calendly !== "#" ? (
+                <div className="h-[650px] w-full">
+                  <InlineWidget url={calendly} styles={{ height: '100%', width: '100%' }} />
+                </div>
+              ) : (
+                <div className="p-8 text-center bg-gray-100 rounded-xl">
+                  <p className="text-black/50">El calendario se mostrará aquí cuando configures el enlace.</p>
+                </div>
+              )}
             </div>
           </div>
         </div>
